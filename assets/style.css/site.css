@@ -1,0 +1,29 @@
+/* Header container */
+.site-header {
+    background: #333;
+    padding: 10px;
+}
+
+/* Logo + title row */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Logo size control */
+/* HARD FIX for very large images */
+.site-logo {
+    max-height: 50px;     /* 👈 logo ki max height */
+    max-width: 150px;    /* 👈 width bhi control */
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Site title */
+.site-title {
+    font-size: 20px;
+    font-weight: bold;
+}

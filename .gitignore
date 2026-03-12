@@ -1,0 +1,20 @@
+# Environment secrets
+.env
+
+# Composer dependencies
+vendor/
+
+# Uploaded files
+assets/uploads/
+
+# Logs
+error_log.txt
+*.log
+
+# Composer binaries
+composer.phar
+composer.bat
+
+# OS files
+.DS_Store
+Thumbs.db

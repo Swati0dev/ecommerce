@@ -1,0 +1,78 @@
+/* ===== ADMIN LAYOUT ===== */
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen;
+    background: #0c0c0e;
+}
+
+/* ===== WRAPPER ===== */
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 220px;
+    background: #000000; /* WordPress dark */
+    color: #294495;
+    flex-shrink: 0;
+}
+
+/* Sidebar title */
+.sidebar-title {
+    padding: 16px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    background: #23282d;
+    color: #fff;
+    border-bottom: 1px solid #2c3338;
+}
+
+/* Menu list */
+.sidebar-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar-menu li a {
+    display: block;
+    padding: 12px 20px;
+    color: #080809;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Hover / active effect */
+.sidebar-menu li a:hover {
+    background: #2271b1;
+    color: #fff;
+}
+
+/* Logout */
+.sidebar-menu li.logout a {
+    color: #f0a3a3;
+}
+
+.sidebar-menu li.logout a:hover {
+    background: #070202;
+    color: #fff;
+}
+
+/* ===== CONTENT AREA ===== */
+.admin-content {
+    flex: 1;
+    padding: 20px;
+    background: #f0f0f1;
+}
+
+.admin-content h1 {
+    margin-top: 0;
+}
+
+
+
+
+
