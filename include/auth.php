@@ -1,14 +1,14 @@
 <?php
 
 function checkLogin() {
-    if (!isset($_SESSION['user_id'])) {
+    if (!isset($_SESSION['users_id'])) {
         redirect('sign-in.php');
         exit;
     }
 }
 
 function isLoggedIn() {
-    return isset($_SESSION['user_id']);
+    return isset($_SESSION['users_id']);
 }
 
 function login($email, $password, $pdo) {
@@ -20,16 +20,16 @@ function login($email, $password, $pdo) {
     $stmt->execute([$email]);
 
     // ✅ FETCH ONLY ONCE
-    $user = $stmt->fetch();
+    $users = $stmt->fetch();
 
-    if ($user && !empty($user['password']) && password_verify($password, $user['password'])) {
+    if ($users && !empty($users['password']) && password_verify($password, $users['password'])) {
 
         session_regenerate_id(true);
 
-        $_SESSION['user_id']   = $user['id'];
-        $_SESSION['user_name'] = $user['name'];
-        $_SESSION['user_email'] = $user['email'];
-        $_SESSION['user_role'] = $user['role'] ?? 'user';
+        $_SESSION['users_id']   = $users['id'];
+        $_SESSION['users_name'] = $users['name'];
+        $_SESSION['users_email'] = $users['email'];
+        $_SESSION['users_role'] = $users['role'] ?? 'users';
 
         return true;
     }
@@ -39,8 +39,8 @@ function login($email, $password, $pdo) {
 
 function checkAdmin() {
     if (
-        !isset($_SESSION['user_role']) ||
-        $_SESSION['user_role'] !== 'admin'
+        !isset($_SESSION['users_role']) ||
+        $_SESSION['users_role'] !== 'admin'
     ) {
         redirect('dashboard.php');
         exit;

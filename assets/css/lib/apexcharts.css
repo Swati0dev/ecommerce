@@ -16,7 +16,7 @@
 
 .apexcharts-canvas {
   position: relative;
-  user-select: none
+  users-select: none
 }
 
 .apexcharts-canvas ::-webkit-scrollbar {

@@ -9,11 +9,11 @@ if (!$order_id) {
 }
 
 /*
-1️⃣ Order + User info
+1️⃣ Order + users info
 */
 $sqlOrder = "SELECT orders.*, users.name, users.email
              FROM orders
-             JOIN users ON orders.user_id = users.id
+             JOIN users ON orders.users_id = users.id
              WHERE orders.id = ?";
 $stmt = $pdo->prepare($sqlOrder);
 $stmt->execute([$order_id]);

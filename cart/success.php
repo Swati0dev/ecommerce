@@ -26,10 +26,10 @@ if ($intent->status === 'succeeded') {
 
     // 3. Insert Order
     $stmt = $pdo->prepare(
-        "INSERT INTO orders (user_id, total_amount, status, created_at)
+        "INSERT INTO orders (users_id, total_amount, status, created_at)
          VALUES (?, ?, 'Pending', NOW())"
     );
-    $stmt->execute([$_SESSION['user_id'], $total]);
+    $stmt->execute([$_SESSION['users_id'], $total]);
     $order_id = $pdo->lastInsertId();
 
     // 4. Insert Order Items
@@ -57,7 +57,7 @@ if ($intent->status === 'succeeded') {
                 <p>Your order will be processed soon.</p>
                 ";
 
-                sendEmail($_SESSION['user_email'], 'Your Order Receipt', $msg);
+                sendEmail($_SESSION['users_email'], 'Your Order Receipt', $msg);
 
 
 } else {

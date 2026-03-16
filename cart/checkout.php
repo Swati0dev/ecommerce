@@ -21,8 +21,8 @@ try {
     }
 
     // 3. Create Order
-    $stmt = $pdo->prepare("INSERT INTO orders (user_id, total_amount) VALUES (?, ?)");
-    $stmt->execute([$_SESSION['user_id'], $grandTotal]);
+    $stmt = $pdo->prepare("INSERT INTO orders (users_id, total_amount) VALUES (?, ?)");
+    $stmt->execute([$_SESSION['users_id'], $grandTotal]);
     $orderId = $pdo->lastInsertId();
 
     // 4. Create Order Items

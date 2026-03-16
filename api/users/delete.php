@@ -13,7 +13,7 @@ if (!$id) {
     exit;
 }
 
-if ($id == $_SESSION['user_id']) {
+if ($id == $_SESSION['users_id']) {
     echo json_encode(['status'=>'error','message'=>'You cannot delete yourself']);
     exit;
 }

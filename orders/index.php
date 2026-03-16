@@ -2,10 +2,10 @@
 require '../include/load.php';
 checkLogin();
 
-// Orders + Users JOIN
+// Orders + users JOIN
 $sql = "SELECT orders.*, users.name AS customer_name
         FROM orders
-        JOIN users ON orders.user_id = users.id
+        JOIN users ON orders.users_id = users.id
         ORDER BY orders.created_at DESC";
 
 $stmt = $pdo->query($sql);

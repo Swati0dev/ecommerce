@@ -73,8 +73,16 @@ include 'partials/head.php';
             Cart (<?= isset($_SESSION['cart']) ? count($_SESSION['cart']) : 0 ?>)
         </a>
 
-        <?php if(isset($_SESSION['user_id'])): ?>
-            <a href="dashboard.php" style="color:yellow;margin-left:10px;">Dashboard</a>
+        <?php if(isset($_SESSION['users_id'])): ?>
+            <?php 
+                // Yahan hum decide kar rahe hain ki link kahan jayega
+                // Agar role 'admin' hai toh dashboard.php, warna users-profile.php
+                $dashboardPath = ($_SESSION['users_role'] === 'admin') ? 'dashboard.php' : 'users-profile.php';
+            ?>
+            <a href="<?= $dashboardPath ?>" style="color:yellow;margin-left:10px;">Dashboard</a>
+            
+            <a href="logout.php" style="color:red;margin-left:10px; font-size:12px;">Logout</a>
+            
         <?php else: ?>
             <a href="sign-in.php" style="color:white;margin-left:10px;">Login</a>
         <?php endif; ?>

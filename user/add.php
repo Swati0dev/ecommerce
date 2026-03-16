@@ -34,7 +34,7 @@ include '../partials/head.php';
 <body>
 <?php include '../partials/sidebar.php'; ?>
 <div class="content">
-    <h2>Add New User</h2>
+    <h2>Add New users</h2>
     <?php if($error): ?><p style="color:red"><?= e($error) ?></p><?php endif; ?>
 
     <form method="POST">
@@ -49,11 +49,11 @@ include '../partials/head.php';
 
         Role:<br>
         <select name="role">
-            <option value="user">Customer</option>
+            <option value="users">Customer</option>
             <option value="admin">Admin</option>
         </select><br><br>
 
-        <button type="submit">Save User</button>
+        <button type="submit">Save users</button>
     </form>
 </div>
 </body>

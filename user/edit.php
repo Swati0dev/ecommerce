@@ -8,8 +8,8 @@ if (!$id) redirect('index.php');
 
 $stmt = $pdo->prepare("SELECT * FROM users_new WHERE id=?");
 $stmt->execute([$id]);
-$user = $stmt->fetch();
-if (!$user) die("User not found");
+$users = $stmt->fetch();
+if (!$users) die("users not found");
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $name = $_POST['name'];
@@ -35,21 +35,21 @@ include '../partials/head.php';
 <body>
 <?php include '../partials/sidebar.php'; ?>
 <div class="content">
-    <h2>Edit User</h2>
+    <h2>Edit users</h2>
     <form method="POST">
         Name:<br>
-        <input name="name" value="<?= e($user['name']) ?>"><br><br>
+        <input name="name" value="<?= e($users['name']) ?>"><br><br>
 
         Email:<br>
-        <input name="email" value="<?= e($user['email']) ?>"><br><br>
+        <input name="email" value="<?= e($users['email']) ?>"><br><br>
 
         New Password:<br>
         <input type="password" name="password"><br><br>
 
         Role:<br>
         <select name="role">
-            <option value="user" <?= $user['role']=='user'?'selected':'' ?>>Customer</option>
-            <option value="admin" <?= $user['role']=='admin'?'selected':'' ?>>Admin</option>
+            <option value="users" <?= $users['role']=='users'?'selected':'' ?>>Customer</option>
+            <option value="admin" <?= $users['role']=='admin'?'selected':'' ?>>Admin</option>
         </select><br><br>
 
         <button>Update</button>

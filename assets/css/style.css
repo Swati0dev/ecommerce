@@ -22,9 +22,9 @@
 1. Use a consistent sensible line-height in all browsers.
 2. Prevent adjustments of font size after orientation changes in iOS.
 3. Use a more readable tab size.
-4. Use the user's configured `sans` font-family by default.
-5. Use the user's configured `sans` font-feature-settings by default.
-6. Use the user's configured `sans` font-variation-settings by default.
+4. Use the users's configured `sans` font-family by default.
+5. Use the users's configured `sans` font-feature-settings by default.
+6. Use the users's configured `sans` font-variation-settings by default.
 */
 html {
   line-height: 1.5; /* 1 */
@@ -88,7 +88,7 @@ strong {
   font-weight: bolder;
 }
 /*
-1. Use the user's configured `mono` font family by default.
+1. Use the users's configured `mono` font family by default.
 2. Correct the odd `em` font sizing in all browsers.
 */
 code,
@@ -260,7 +260,7 @@ textarea {
 }
 /*
 1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
-2. Set the default placeholder color to the user's configured gray 400 color.
+2. Set the default placeholder color to the users's configured gray 400 color.
 */
 input::-moz-placeholder, textarea::-moz-placeholder {
   opacity: 1; /* 1 */
@@ -525,9 +525,9 @@ select:not([size]){
   display: inline-block;
   vertical-align: middle;
   background-origin: border-box;
-  -webkit-user-select: none;
-     -moz-user-select: none;
-          user-select: none;
+  -webkit-users-select: none;
+     -moz-users-select: none;
+          users-select: none;
   flex-shrink: 0;
   height: 1rem;
   width: 1rem;
@@ -915,9 +915,9 @@ select:not([size]){
   display: inline-block;
   vertical-align: middle;
   background-origin: border-box;
-  -webkit-user-select: none;
-     -moz-user-select: none;
-          user-select: none;
+  -webkit-users-select: none;
+     -moz-users-select: none;
+          users-select: none;
   flex-shrink: 0;
   height: 1rem;
   width: 1rem;
@@ -2398,7 +2398,7 @@ td.fc-header-center{
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-image: url("../images/user-grid/user-grid-img13.png");
+  background-image: url("../images/users-grid/users-grid-img13.png");
 }
 
 #previewImage1, #previewImage2{

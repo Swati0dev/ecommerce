@@ -16,7 +16,7 @@ include '../partials/head.php';
 <div class="content">
     <div style="display:flex; justify-content:space-between;">
         <h1>Manage users_new</h1>
-        <a href="add.php">+ Add New User</a>
+        <a href="add.php">+ Add New users</a>
     </div>
 
     <table border="1" cellpadding="10">

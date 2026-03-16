@@ -73,9 +73,9 @@
   .mfp-arrow,
   .mfp-preloader,
   .mfp-counter {
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    user-select: none; }
+    -webkit-users-select: none;
+    -moz-users-select: none;
+    users-select: none; }
   
   .mfp-loading.mfp-figure {
     display: none; }

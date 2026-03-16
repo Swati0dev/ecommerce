@@ -41,7 +41,7 @@ $total = 0;
 
 <h3>Total: $<?= number_format($total,2) ?></h3>
 
-<?php if(isset($_SESSION['user_id'])): ?>
+<?php if(isset($_SESSION['users_id'])): ?>
 <form action="checkout.php" method="POST">
     <button>Place Order</button>
 </form>
